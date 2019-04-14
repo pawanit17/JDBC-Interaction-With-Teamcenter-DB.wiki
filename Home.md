@@ -22,5 +22,8 @@ This is the client driver program for our TcJdbcSqlProcessor class and would run
 * `sqlProcessor.executeSQL()` This method would execute the input SQL and give the results back in the form of a ResultSet.
 * `getItemIdAndOwners()` This method would take the ResultSet obtained by the SQL executed above and would build a Map out of it, with the key being the ItemID in Teamcenter and the value being the Owner name of it in Teamcenter.
 
+There is a lot to JDBC that you may want to explore, you can get started [here](https://docs.oracle.com/javase/tutorial/jdbc/basics/index.html).
+
+
 Thanks,
 Pavan.
